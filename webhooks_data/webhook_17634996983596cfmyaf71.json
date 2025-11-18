@@ -1,0 +1,19 @@
+{
+  "id": "17634996983596cfmyaf71",
+  "timestamp": "2025-11-18T21:01:38.359Z",
+  "headers": {
+    "host": "localhost:3001",
+    "user-agent": "curl/7.81.0",
+    "accept": "*/*",
+    "content-type": "application/json",
+    "content-length": "71"
+  },
+  "body": {
+    "event": "payment_received",
+    "transaction_id": "TXN999",
+    "amount": 2500
+  },
+  "query": {},
+  "method": "POST",
+  "path": "/destrava-ai-staging-webhooks-baas"
+}

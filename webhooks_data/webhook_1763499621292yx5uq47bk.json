@@ -1,0 +1,28 @@
+{
+  "id": "1763499621292yx5uq47bk",
+  "timestamp": "2025-11-18T21:00:21.292Z",
+  "headers": {
+    "host": "localhost:3001",
+    "user-agent": "curl/7.81.0",
+    "accept": "*/*",
+    "content-type": "application/json",
+    "x-webhook-source": "Destrava-AI",
+    "content-length": "320"
+  },
+  "body": {
+    "event": "new_test_with_file_save",
+    "timestamp": "2025-11-18T21:00:00Z",
+    "data": {
+      "user_id": "99999",
+      "action": "file_save_test",
+      "description": "Testando salvamento em arquivo JSON",
+      "metadata": {
+        "feature": "persistent_storage",
+        "version": "2.0"
+      }
+    }
+  },
+  "query": {},
+  "method": "POST",
+  "path": "/destrava-ai-staging-webhooks-baas"
+}

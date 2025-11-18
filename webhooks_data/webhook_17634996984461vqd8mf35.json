@@ -1,0 +1,20 @@
+{
+  "id": "17634996984461vqd8mf35",
+  "timestamp": "2025-11-18T21:01:38.446Z",
+  "headers": {
+    "host": "localhost:3001",
+    "user-agent": "curl/7.81.0",
+    "accept": "*/*",
+    "content-type": "application/json",
+    "content-length": "90"
+  },
+  "body": {
+    "event": "document_verified",
+    "user_id": "BBB222",
+    "document_type": "CPF",
+    "status": "approved"
+  },
+  "query": {},
+  "method": "POST",
+  "path": "/destrava-ai-staging-webhooks-baas"
+}
